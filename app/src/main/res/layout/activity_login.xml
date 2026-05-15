@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F4F6F9">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="28dp"
+        android:gravity="center_horizontal">
+
+        <!-- Top Space -->
+
+        <Space
+            android:layout_width="wrap_content"
+            android:layout_height="60dp"/>
+
+        <!-- App Logo -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🧵"
+            android:textSize="70sp"/>
+
+        <!-- App Name -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KutiraKone"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:textColor="#4A148C"
+            android:layout_marginTop="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Zero-Waste Fabric Exchange"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- Email Input -->
+
+        <EditText
+            android:id="@+id/loginEmail"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Enter Email"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Password Input -->
+
+        <EditText
+            android:id="@+id/loginPassword"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:hint="Enter Password"
+            android:inputType="textPassword"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:background="@android:drawable/edit_text"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Login Button -->
+
+        <Button
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Login"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#7E57C2"/>
+
+        <!-- Create Account Button -->
+
+        <Button
+            android:id="@+id/goRegisterBtn"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Create New Account"
+            android:textSize="16sp"
+            android:textColor="#4A148C"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#EDE7F6"/>
+
+    </LinearLayout>
+
+</ScrollView>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1027160564967",
+    "project_id": "kutirakone-a682f",
+    "storage_bucket": "kutirakone-a682f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1027160564967:android:301811c15855425a92ae42",
+        "android_client_info": {
+          "package_name": "com.example.kutirakone"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9Pkx42F_fBSbhSp-c3Xiv309gtfNI6x8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Title -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Upload Fabric Scrap"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:textColor="#4A148C"
+            android:layout_marginBottom="10dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Share leftover fabrics with artisans"
+            android:textSize="16sp"
+            android:textColor="#666666"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Image Upload Card -->
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="220dp"
+            android:layout_marginBottom="25dp"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="6dp"
+            xmlns:app="http://schemas.android.com/apk/res-auto">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical"
+                android:gravity="center"
+                android:background="#EDE7F6"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="🖼"
+                    android:textSize="50sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Add Fabric Image"
+                    android:textSize="20sp"
+                    android:textStyle="bold"
+                    android:textColor="#4A148C"
+                    android:layout_marginTop="10dp"/>
+
+                <Button
+                    android:id="@+id/selectImageBtn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Select Image"
+                    android:layout_marginTop="18dp"
+                    android:backgroundTint="#7E57C2"
+                    android:textColor="#FFFFFF"/>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+        <!-- Material Input -->
+
+        <EditText
+            android:id="@+id/materialInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Material Type (Cotton, Silk...)"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Size Input -->
+
+        <EditText
+            android:id="@+id/sizeInput"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Fabric Size"
+            android:background="@android:drawable/edit_text"
+            android:padding="15dp"
+            android:textSize="16sp"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- Save Button -->
+
+        <Button
+            android:id="@+id/saveFabricBtn"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Save Fabric"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"/>
+
+    </LinearLayout>
+
+</ScrollView>
